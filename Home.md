@@ -47,7 +47,8 @@ Por ser o protocolo mais utilizado, é interessante entender quando utilizar os 
 - **GET** - Quando precisar listar o recurso desejado.
 - **POST** - Quando for criar um recurso.
 - **PUT** - Quando precisar atualizar um recurso por inteiro.
-- **PATCH** - Quando precisar atualizar um recurso parcialmente.
+- **PATCH** - Quando precisar atualizar parcialmente o recurso.
+- **DELETE** - Quando for excluir recursos.
 
 Os _status_ HTTP também são de grande importância quando for responder uma requisição do cliente, a correta implementação
 desse ponto é caminho para atender o requisito _Uniform Interface_.
@@ -56,4 +57,3 @@ Os _status_ se dividem nas seguintes famílias.
 - 3xx - Redirecionamentos
 - 4xx - Erro no lado do cliente
 - 5xx - Erro no lado do servidor
-
